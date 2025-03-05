@@ -1,0 +1,235 @@
+body {
+    background-color: #f1f1f1;
+    color: #333;
+    font-family: "Open Sans", sans-serif;
+}
+
+.navbar {
+    background-color: #2a323e; /* Màu nền navbar */
+}
+
+.navbar-brand img {
+    height: 40px; /* Điều chỉnh chiều cao của logo */
+    width: auto;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-item a {
+    color: #ffffff !important;
+}
+
+.nav-item a:hover {
+    color: #f8f9fa;
+}
+
+.form-control {
+    color: #ffffff;
+    background-color: #c2cacf;
+}
+
+.btn-outline-success {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+.btn-outline-success:hover {
+    background-color: #ffffff;
+    color: #2a323e;
+}
+
+/* Dropdown menu cho đăng nhập và đăng ký */
+.dropdown-menu {
+    background-color: #2a323e;
+    transition: opacity 0.2s ease;
+    opacity: 0; /* Ẩn dropdown menu ban đầu */
+    display: block;
+    visibility: hidden;
+}
+
+.dropdown-menu.show {
+    opacity: 1; /* Hiển thị dropdown menu khi có lớp "show" */
+    visibility: visible;
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover {
+    background-color: #1a1f2b;
+    color: #ffffff !important;
+}
+
+#search_bar {
+    height: 40px;
+    width: 550px;
+}
+
+/* css main*/
+.intro-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.intro-container h1 {
+    color: #333;
+    font-size: 24px;
+    text-align: center;
+}
+
+.intro-container p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.commitments {
+    margin-top: 20px;
+}
+
+.commitments h2 {
+    color: #444;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.commitments ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.commitments ul li {
+    color: #555;
+    font-size: 16px;
+    padding: 8px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.layout-contact {
+    display: flex;
+    flex-direction: row;
+}
+
+.contact {
+    margin-bottom: 20px;
+    border-radius: 5px;
+    background: #fff;
+    margin-top: 200px;
+}
+
+h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.contact h4::before,
+.form-contact h4::before {
+    background: #c0a600;
+    content: '';
+    right: 0;
+    left: 0;
+    position: absolute;
+    bottom: -5px;
+    height: 3px;
+    display: block;
+    z-index: 1;
+    width: 40%;
+}
+
+.contact .info-contact {
+    padding: 5px;
+    border-radius: 0 0 10px 10px;
+}
+
+.group-address {
+    margin-top: 10px;
+}
+
+.contact .group-address ul {
+    list-style: none;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+
+.contact .group-address ul li {
+    margin-bottom: 15px;
+    /*display: inline-block;*/
+    position: relative;
+    width: 100%;
+    -ms-flex: 0 0 50%;
+    flex: 0 0 50%;
+    max-width: 50%;
+    display: flex;
+    align-items: center;
+}
+
+.contact .group-address ul li .icon {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #c0a600;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.form-contact h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+}
+
+.form-contact .content-form {
+    padding: 5px;
+    display: block;
+}
+
+form {
+    display: block;
+    margin-top: 0em;
+}
+
+.group_contact {
+    margin-bottom: 10px;
+}
+
+.form-contact .group_contact .btn-lienhe {
+    background: #c0a600;
+    color: #fff;
+    border: initial;
+    padding: 0 20px;
+    line-height: 35px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+#contact-map {
+    height: 100%;
+
+}
+
+.map {
+    margin: 200px 40px 50px 60px;
+}
+
+.map iframe {
+    width: 600px;
+    height: 700px;
+}

@@ -1,0 +1,626 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*nav start*/
+.navbar {
+    background-color: #2a323e; /* Màu nền navbar */
+    padding-left: 100px;
+    padding-right: 100px;
+    width: 100%;
+    transition: all 0.3s ease; /* Thêm hiệu ứng khi cố định */
+    z-index: 1000;
+
+}
+
+.navbar-placeholder {
+    height: 70px;
+}
+
+.navbar-brand img {
+    height: 60px; /* Điều chỉnh chiều caos của logo */
+    width: 160px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-item a {
+    color: #ffffff !important;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+#search_bar {
+    width: 100%;
+    padding-right: 40px; /* Tạo khoảng trống cho icon bên phải */
+    background-color: #ccc;
+}
+.input-container .input-group-text i:hover {
+    color: white;
+}
+
+
+
+.input-group-text {
+    position: absolute;
+    right: 10px;
+    background: transparent;
+    padding: 0; /* Nếu cần, điều chỉnh khoảng cách của icon */
+    color: inherit; /* Để đảm bảo màu sắc của icon không bị thay đổi */
+    border: none; /* Xóa đường viền nếu có */
+}
+
+/* Dropdown menu cho đăng nhập và đăng ký */
+.dropdown-menu {
+    background-color: #2a323e;
+    transition: opacity 0.2s ease;
+    opacity: 0; /* Ẩn dropdown menu ban đầu */
+    display: block;
+    visibility: hidden;
+}
+
+.dropdown-menu.show {
+    opacity: 1; /* Hiển thị dropdown menu khi có lớp "show" */
+    visibility: visible;
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover {
+    background-color: #1a1f2b;
+    color: #ffffff !important;
+}
+#search_bar{
+    height: 40px;
+    width: 550px;
+}
+/*navbar end*/
+
+/*top-review start*/
+.top-review {
+    padding-top: 15px;
+    padding-bottom: 5px;
+}
+
+.from-to {
+    display: flex;
+    flex-direction: row;
+    align-items:baseline;
+    justify-content: flex-start;
+
+}
+
+.from-to p a:first-child:hover {
+    color: #133E87;
+}
+
+.from-to a {
+    margin-left: 10px;
+    margin-right: 10px;
+    text-decoration-line: none;
+}
+
+.color-dark {
+    color:#101010
+}
+
+/*product-detail start*/
+.view{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: "Open Sans", sans-serif;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.slide-image{
+    padding: 15px 15px;
+}
+.arrow {
+    font-size: 24px;
+    color: #333;
+    position: absolute;
+    margin-top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 1;
+    background-color: #eee;
+    border-radius: 50%;
+    padding: 8px;
+}
+
+.left-arrow {
+    left: -30px;
+}
+
+.right-arrow {
+    right: -30px;
+}
+
+.arrow:hover {
+    color: #000000;
+}
+
+.product-img{
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    margin: auto;
+}
+
+.thumbnail{
+    width: 70px;
+    cursor: pointer;
+}
+
+.product-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.thumbnails-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.active-thumbnail {
+    border: 2px solid red;
+}
+
+/*view start*/
+.view-product{
+    padding: 10px 20px;
+}
+
+.view-product h1{
+    color: #000;
+    font-size: 20px;
+}
+
+.report{
+    text-align: right;
+    display: block;
+    text-decoration-line: none;
+}
+/*view end*/
+
+/*product-price start*/
+.view-product {
+    display: flex;
+    flex-direction: column;
+
+}
+.product-price{
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #eee;
+    height: 50px;
+    padding: 0 10px;
+}
+
+.current-price{
+    color: #133E87;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.discount{
+    color: #133E87;
+    padding: 2px 5px;
+    font-size: 14px;
+}
+
+.original-price{
+    color: #a0a0a0;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+/*product-price end*/
+
+/*mini-voucher start*/
+.dis-code{
+    margin: 10px 0;
+    padding: 0 10px;
+    display: flex;
+    height: 335px;
+}
+
+.voucher{
+    padding: 0;
+    color: #757575;
+    font-size: 18px;
+}
+
+.mini-voucher{
+    background-color: #fff;
+    color: #2a322e;
+    padding: 12px 10px;
+    border-radius: 5px;
+    text-align: left;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.mini-voucher:hover{
+    color: #133E87;
+}
+/*mini-voucher end*/
+
+/*return-policy start*/
+.return-policy{
+    margin: 10px 0;
+    padding: 0 10px;
+    background-color: #eee;
+}
+
+.policy-title{
+    padding: 0;
+    font-size: 18px;
+    color: #757575;
+}
+
+.policy-time{
+    text-align: left;
+    padding: 10px 0;
+    font-size: 16px;
+}
+
+.policy-fee{
+    padding: 10px;
+    font-size: 16px;
+}
+
+.policy-popover{
+    padding: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+.policy-popover i{
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.popover-content{
+    visibility: hidden;
+    width: 200px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 8px;
+    border-radius: 5px;
+
+    /*dinh vi popover*/
+    position: absolute;
+    bottom: 125%;
+    right: calc(38% - 4px);
+    transform: translateY(20%);
+
+    /*mui ten*/
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.popover-content::after{
+    content: "";
+    position: absolute;
+    top: 100%; 
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.policy-popover:hover .popover-content{
+    visibility: visible;
+    opacity: 1;
+}
+/*return policy end*/
+
+/*respon cho man hinh nho hon*/
+@media (max-width: 768px) {
+    .button-container{
+        flex: 1 1 calc(50% - 10px); /*chuyen thanh 2 nut 1 hang*/
+    }
+}
+
+@media (max-width: 480px) {
+    .button-container{
+        flex: 1 1 100%; /*chuyen thanh 1 nut 1 hang cho man hinh rat nho*/
+    }
+}
+/*type end*/
+
+/*quantity start*/
+.quantity{
+    margin: 15px 0;
+}
+
+.quantity-title{
+    font-size: 18px;
+    color: #757575;
+    padding: 10px;
+}
+
+.quantity-selector{
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    padding: 0;
+    width: auto;
+}
+
+.quantity-selector button{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 0;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.quantity-selector button:disabled {
+    background-color: #c0c0c0;
+    cursor: not-allowed;
+}
+
+.quantity-display {
+    min-width: 100px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #000;
+    font-size: 20px;
+    color: #000;
+}
+/*quantity end*/
+
+/*end-btn start*/
+.end-btn{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.end-btn .cart-btn, .buy-with-voucher {
+    margin: 0;
+}
+.button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border: 1px solid #133E87;
+    color: #133E87;
+    border-radius: 2px;
+}
+.bwv{
+    width: 200px;
+    height: 46px;
+    /*padding: 10px 15px;*/
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    background-color: #133E87;
+    border-radius: 2px;
+}
+
+.button:hover {
+    background-color: #fff;
+}
+
+.bwv:hover {
+    background-color: #133fb9;
+}
+/*end-btn end*/
+
+/*modal start*/
+.modal{
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    overflow: auto;
+    padding-top: 60px;
+}
+
+.modal-content{
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/*nut dong modal*/
+.close{
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+}
+
+.close:hover, .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+/*modal end*/
+
+/*duong phan cach*/
+.divider{
+    height: 2px;
+    background-color: #eee;
+    width: 100%;
+    margin: 20px 0;
+}
+
+/*review start*/
+.review-product {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+.review-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin: 20px 0;
+
+}
+
+.review-card img.rounded-circle {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+}
+
+.review-card .d-flex.gap-3 img {
+    border-radius: 8px;
+    max-width: 150px;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+/*popover img start*/
+.review-img {
+    width: 150px;
+    height: auto;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.review-img:hover {
+    transform: scale(1.05);
+}
+
+.popover-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.popover-img {
+    max-width: 90%;
+    max-height: 90%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.close-popover {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+}
+/*popover end*/
+
+.text-muted.d-block {
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.text-muted.small {
+    font-size: 12px;
+    color: #6c757d;
+}
+
+.shop-response {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.shop-response:hover {
+    background-color: #e9ecef;
+}
+
+.shop-response .response-header {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+/*review end*/
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle) {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #007bff; /* Màu của gạch chân khi hover */
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle):hover {
+    color: #007bff; /* Màu chữ khi hover */
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle):hover::after {
+    width: 100%;
+}
+
+/* Loại trừ hiệu ứng cho icon giỏ hàng và user */
+.navbar-nav .nav-item .nav-link.gh i.fas {
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-item .nav-link.gh i.fas:hover {
+    color: #007bff;
+}

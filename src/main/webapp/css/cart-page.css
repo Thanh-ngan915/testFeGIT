@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif Arial;
+    background: #f4f4f4;
+}
+
+/*nav start*/
+.navbar {
+    background-color: #2a323e; /* Màu nền navbar */
+    padding-left: 100px;
+    padding-right: 100px;
+    position: fixed;
+    width: 100%;
+    transition: all 0.3s ease; /* Thêm hiệu ứng khi cố định */
+    z-index: 1000;
+
+}
+
+.navbar-placeholder {
+    height: 70px;
+}
+
+.navbar-brand img {
+    height: 60px; /* Điều chỉnh chiều caos của logo */
+    width: 160px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-item a {
+    color: #ffffff !important;
+}
+
+.nav-item a:hover {
+    color: #f8f9fa;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+#search_bar {
+    width: 100%;
+    padding-right: 40px; /* Tạo khoảng trống cho icon bên phải */
+    background-color: #ccc;
+}
+.input-container .input-group-text i:hover {
+    color: white;
+}
+
+
+
+.input-group-text {
+    position: absolute;
+    right: 10px;
+    background: transparent;
+    padding: 0; /* Nếu cần, điều chỉnh khoảng cách của icon */
+    color: inherit; /* Để đảm bảo màu sắc của icon không bị thay đổi */
+    border: none; /* Xóa đường viền nếu có */
+}
+
+
+/* Dropdown menu cho đăng nhập và đăng ký */
+.dropdown-menu {
+    background-color: #2a323e;
+    transition: opacity 0.2s ease;
+    opacity: 0; /* Ẩn dropdown menu ban đầu */
+    display: block;
+    visibility: hidden;
+}
+
+.dropdown-menu.show {
+    opacity: 1; /* Hiển thị dropdown menu khi có lớp "show" */
+    visibility: visible;
+}
+
+.dropdown-item {
+    color: #ffffff !important;
+}
+
+.dropdown-item:hover {
+    background-color: #1a1f2b;
+    color: #ffffff !important;
+}
+#search_bar{
+    height: 40px;
+    width: 550px;
+}
+/*navbar end*/
+
+/*site start*/
+.top-review {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.from-to {
+    display: flex;
+    flex-direction: row;
+    align-items:baseline;
+    justify-content:center;
+
+}
+
+.from-to p a:first-child:hover {
+    color: #2a323e;
+}
+
+.from-to a {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.color-dark {
+    color:#101010
+}
+/*site end  */
+
+/*cart start*/
+.top-review {
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.from-to {
+    display: flex;
+    flex-direction: row;
+    align-items:baseline;
+    justify-content:center;
+
+}
+
+.from-to p a:first-child:hover {
+    color: #2a323e;
+}
+
+.from-to a {
+    margin-left: 10px;
+    margin-right: 10px;
+    text-decoration-line: none;
+}
+
+.color-dark {
+    color:#2a323e
+}
+
+.product-table{
+    width: 80%;
+    margin: 0 auto;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    padding: 10px;
+    overflow: hidden;
+}
+
+.product-table th{
+    padding: 8px;
+    background-color: #f8f9fa;
+    width: 20%;
+    font-weight: bolder;
+}
+
+.product-table td{
+    padding: 8px;
+}
+
+.product-table img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#btn-choose,
+#btn-delete {
+    width: 1px;
+    white-space: nowrap;
+}
+
+.product-name, .product-prices {
+    margin: 0;
+}
+.product-quantity {
+    width: 40px;
+    padding: 3px;
+}
+input{
+    cursor: pointer;
+}
+.remove-btn {
+    color: #2a323e;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.total {
+    margin: 20px;
+}
+.btn-total {
+    margin:20px 0 20px 75%;
+    background-color: #2a323e;
+    color: #ffffff; /* Màu chữ trắng */
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    height: fit-content;
+    text-align: center;
+    margin: 0 auto;
+}
+
+table, td, th {
+    border:none;
+    padding: 8px;
+    text-align: center;
+}
+/*cart end*/
+
+footer p{
+    line-height: 1.6;
+}
+/* Hover cho các mục menu */
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle) {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #007bff; /* Màu của gạch chân khi hover */
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle):hover {
+    color: #007bff; /* Màu chữ khi hover */
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle):hover::after {
+    width: 100%;
+}
+
+/* Loại trừ hiệu ứng cho icon giỏ hàng và user */
+.navbar-nav .nav-item .nav-link i.fas {
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-item .nav-link i.fas:hover {
+    color: #007bff;
+}
+/* Cố định gạch chân cho mục Giới thiệu */
+/* Hover effect and underline for the cart icon */

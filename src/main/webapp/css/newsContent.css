@@ -1,0 +1,129 @@
+.news-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.news-title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+.news-author-time {
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+.news-body p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-top: 1rem;
+}
+
+.news-card {
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.2);
+    border: #333333 1px solid;
+}
+
+.card-img-top{
+    height: 100px;
+    width: 250px;
+}
+
+.side_card {
+    width: 255px;
+    height: 200px;
+}
+
+.main-news-card {
+    width: 500px;
+    height: 400px;
+
+}
+
+.side_card {
+    margin-left: 100px;
+}
+
+.mini_news {
+    width: 255px;
+    margin-left: 100px;
+}
+
+.news-img img {
+    width: 380px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.news-content-card {
+    max-width: 410px
+}
+.news-content-card .news-title {
+    font-size: 18px;
+}
+
+.news-card-title {
+    font-size: 14px;
+    font-weight: bold;
+}
+.news-card-text {
+    font-size: 0.9rem;
+    color: #666;
+}
+.news-meta {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+.sidebar-title-only {
+    padding: 0.5rem 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle) {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #007bff; /* Màu của gạch chân khi hover */
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle):hover {
+    color: #007bff; /* Màu chữ khi hover */
+}
+
+.navbar-nav .nav-item .nav-link:not(.dropdown-toggle):hover::after {
+    width: 100%;
+}
+
+/* Loại trừ hiệu ứng cho icon giỏ hàng và user */
+.navbar-nav .nav-item .nav-link i.fas {
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-item .nav-link i.fas:hover {
+    color: #007bff;
+}
+/* Cố định gạch chân cho mục Giới thiệu */
+.navbar-nav .nav-item .nav-link.new::after {
+    width: 100%;
+    left: 0;
+    transform: none;
+}
+
+.navbar-nav .nav-item .nav-link.new{
+    color: #007bff;
+}
+
+
+
+
+
+
